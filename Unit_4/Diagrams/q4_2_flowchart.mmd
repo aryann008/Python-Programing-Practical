@@ -1,0 +1,12 @@
+flowchart TD
+    N0(["Start"])
+    N1["Write 12 records to students.csv"]
+    N2["Read CSV with DictReader"]
+    N3["Mean, min, max and group counts"]
+    N4{"Score >= threshold ?"}
+    N5["Export filtered data to JSON"]
+    N6["Export filtered data to XML"]
+    N7["Export filtered data to HTML"]
+    N8[/"Print summary"/]
+    N9(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8 --> N9

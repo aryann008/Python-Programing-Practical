@@ -1,0 +1,11 @@
+flowchart TD
+    N0(["Start"])
+    N1["Create DataFrame (25 students x 5 subjects)"]
+    N2["Compute Total and Percentage"]
+    N3["Assign grade with pd.cut"]
+    N4["Bar chart of subject averages"]
+    N5["Pie chart of grade share (explode top)"]
+    N6["Histogram of percentages"]
+    N7["Save PNGs at 300 DPI"]
+    N8(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8

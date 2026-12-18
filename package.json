@@ -1,0 +1,29 @@
+{
+  "name": "python-practical-yourname-rollno",
+  "version": "1.0.0",
+  "description": "Python Programming Practical - 10 programs across 5 units (npm scripts are only shortcuts; no Node dependencies)",
+  "author": "Your Name (Your RollNo)",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "python run_tests.py",
+    "install:deps": "pip install -r requirements.txt",
+    "q1_2": "cd Unit_1 && python q1_2_text_forensics.py",
+    "q1_3": "cd Unit_1 && python q1_3_gradebook.py",
+    "q2_1": "cd Unit_2 && python q2_1_retail_billing.py",
+    "q2_3": "cd Unit_2 && python q2_3_scientific_calculator.py",
+    "q3_1": "cd Unit_3 && python q3_1_banking.py",
+    "q3_2": "cd Unit_3 && python q3_2_payroll.py",
+    "q4_1": "cd Unit_4 && python q4_1_log_analyzer.py",
+    "q4_2": "cd Unit_4 && python q4_2_csv_etl.py",
+    "q5_2": "cd Unit_5 && python q5_2_student_charts.py",
+    "q5_3": "cd Unit_5 && python q5_3_dashboard.py"
+  },
+  "keywords": [
+    "python",
+    "practical",
+    "numpy",
+    "pandas",
+    "matplotlib"
+  ]
+}

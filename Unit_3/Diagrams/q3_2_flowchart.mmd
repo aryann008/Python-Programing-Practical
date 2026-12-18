@@ -1,0 +1,11 @@
+flowchart TD
+    N0(["Start"])
+    N1["Define Employee base class"]
+    N2["Define FullTime, PartTime, Intern subclasses"]
+    N3["Create mixed list of employee objects"]
+    N4{"For each employee"}
+    N5["Call calculate_salary() (overridden)"]
+    N6["Add to total expenditure"]
+    N7[/"Print payroll report"/]
+    N8(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8

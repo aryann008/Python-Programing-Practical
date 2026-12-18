@@ -1,0 +1,12 @@
+flowchart TD
+    N0(["Start"])
+    N1[/"Input paragraph and password"/]
+    N2["Extract words and sentences"]
+    N3["Count upper / lower / digits / special / spaces"]
+    N4["Find palindromes and reverse words (slicing)"]
+    N5["Mask emails and phone numbers"]
+    N6{"Check 5 password rules"}
+    N7["Strength score = rules passed"]
+    N8[/"Print report and strength"/]
+    N9(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8 --> N9

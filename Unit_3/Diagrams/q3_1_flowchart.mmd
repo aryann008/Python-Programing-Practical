@@ -1,0 +1,12 @@
+flowchart TD
+    N0(["Start"])
+    N1[/"Show menu and read choice"/]
+    N2{"Which option ?"}
+    N3["Create / deposit / withdraw / transfer"]
+    N4{"Valid amount and funds ?"}
+    N5["Update private balance and history"]
+    N6["Show / history / interest / summary"]
+    N7{"Choice = 0 ?"}
+    N8[/"Print result or error message"/]
+    N9(["Exit"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8 --> N9

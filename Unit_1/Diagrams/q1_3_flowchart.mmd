@@ -1,0 +1,12 @@
+flowchart TD
+    N0(["Start"])
+    N1[/"Input N students (roll, name, 4 marks)"/]
+    N2["Pack each record into a nested tuple"]
+    N3["Unpack: total, percentage, grade"]
+    N4{"All subjects >= 40 ?"}
+    N5["Find topper and lowest scorer"]
+    N6["Compute subject-wise averages"]
+    N7["Rank names by percentage (tuple)"]
+    N8[/"Print formatted table and summary"/]
+    N9(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8 --> N9

@@ -1,0 +1,12 @@
+flowchart TD
+    N0(["Start"])
+    N1["Write 25 log lines to server.log (mode w)"]
+    N2["Read file line by line (mode r)"]
+    N3["Count lines, words, characters"]
+    N4["Count INFO / WARNING / ERROR"]
+    N5["Find top 5 frequent words"]
+    N6["Write report.txt (mode w)"]
+    N7["Append timestamp to audit.txt (mode a)"]
+    N8[/"Print report"/]
+    N9(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8 --> N9

@@ -1,0 +1,12 @@
+flowchart TD
+    N0(["Start"])
+    N1["Load inventory (nested dict)"]
+    N2[/"Read product code and quantity"/]
+    N3{"Valid code and enough stock ?"}
+    N4["Add to cart list, add category to set"]
+    N5["Subtotal, tiered discount (billing_utils)"]
+    N6["GST 18% and round up total"]
+    N7["Set ops: promo bought / not tried"]
+    N8[/"Print timestamped invoice"/]
+    N9(["End"])
+    N0 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N7 --> N8 --> N9
